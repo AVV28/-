@@ -1,0 +1,39 @@
+# Все роботы
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /search/
+Disallow: /*?utm_
+Disallow: /*?from=
+Disallow: /*?sort=
+
+# Яндекс
+User-agent: Yandex
+Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /search/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term
+Clean-param: from&sort /pizza/
+Clean-param: from&sort /sushi/
+Clean-param: from&sort /burgers/
+
+# Google
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /search/
+Disallow: /*?utm_
+Disallow: /*?from=
+Disallow: /*?sort=
+
+Host: https://example.ru
+Sitemap: https://example.ru/sitemap.xml
